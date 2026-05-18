@@ -1,0 +1,18 @@
+<?php
+/**
+ * Настройки модуля digitmind.filequeue.
+ *
+ * Скопируйте этот файл в .settings.php и заполните своими значениями.
+ * Файл .settings.php не должен попадать в репозиторий (.gitignore).
+ */
+return [
+    'rabbitmq' => [
+        'host'     => 'localhost',
+        'port'     => 5672,
+        'user'     => 'guest',
+        'password' => 'guest',
+        'vhost'    => '/',
+        'timeout'  => 10,
+    ],
+];
+

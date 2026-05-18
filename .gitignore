@@ -1,0 +1,17 @@
+# Настройки с учётными данными (создаётся из .settings.php.example)
+.settings.php
+
+# IDE
+.idea/
+.fleet/
+.vscode/
+nbproject/
+.phpintel/
+.zed/
+.project
+*.sublime-project
+*.sublime-workspace
+*.komodoproject
+*.kate-swp
+
+*.back.*
